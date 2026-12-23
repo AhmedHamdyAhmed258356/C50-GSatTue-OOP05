@@ -1,0 +1,140 @@
+==========================================
+Smart Delivery Management System
+==========================================
+
+Shipment System Initialized
+
+==========================================
+Creating Shipments...
+==========================================
+
+Standard Shipment Created
+Express Shipment Created
+International Shipment Created
+
+Total Shipments Created : 3
+
+==========================================
+Object Copying
+==========================================
+
+Original Shipment : SH001
+Assigned Shipment : SH001
+
+Same Object : True
+
+Copied Shipment : SH001
+Same Object : False
+
+------------------------------------------
+Shallow Copy
+------------------------------------------
+
+Original Shipment Address : Cairo
+Copied Shipment Address    : Cairo
+
+Changing copied shipment address...
+
+Original Shipment Address : Giza
+Copied Shipment Address    : Giza
+
+Same Shipment Object : False
+Same DeliveryAddress Object : True
+
+------------------------------------------
+Deep Copy
+------------------------------------------
+
+Original Shipment Address : Cairo
+Copied Shipment Address    : Cairo
+
+Changing copied shipment address...
+
+Original Shipment Address : Cairo
+Copied Shipment Address    : Giza
+
+Same DeliveryAddress Object : False
+
+==========================================
+Extension Methods
+==========================================
+
+SH001 | Standard | 3 KG | In Transit
+SH002 | Express | 2 KG | Out For Delivery
+SH003 | International | 8 KG | Delivered
+
+Is SH001 Delivered? : False
+Is SH002 Delivered? : False
+Is SH003 Delivered? : True
+
+==========================================
+Partial Class and Partial Method
+==========================================
+
+Shipment.cs, Shipment.Tracking.cs and Shipment.Notifications.cs are one class : Shipment
+
+Updating the tracking status of SH001...
+Tracking status changed to: Out For Delivery
+Current Tracking Status : Out For Delivery
+
+==========================================
+Assignment 04 Functionality
+==========================================
+
+Driver : DR001 | Ahmed Mohamed | 01012345678
+
+Standard Shipment
+
+Tracking Code : SH001
+Description   : Laptop
+Estimated Cost: 95 EGP
+
+------------------------------------------
+
+Express Shipment
+
+Tracking Code : SH002
+Extra Fee     : 30 EGP
+Estimated Cost: 100 EGP
+
+------------------------------------------
+
+International Shipment
+
+Tracking Code        : SH003
+Destination Country  : Germany
+Estimated Cost       : 260 EGP
+
+==========================================
+
+Tracking Status
+
+Out For Delivery
+
+Out For Delivery
+
+Delivered
+
+Insurance
+
+Standard Shipment Insurance : 4.75 EGP
+Express Shipment Insurance : 8.00 EGP
+International Shipment Insurance : 31.20 EGP
+
+ITrackable[0] -> Out For Delivery
+ITrackable[1] -> Out For Delivery
+ITrackable[2] -> Delivered
+
+IInsurable[0] -> 4.75 EGP
+IInsurable[1] -> 8.00 EGP
+IInsurable[2] -> 31.20 EGP
+
+Standard Shipment
+
+Tracking Code : SH001
+Description   : Laptop
+Estimated Cost: 95 EGP
+
+Standard Shipment Printed Successfully.
+
+All functionality from Assignment 04 still works.
